@@ -1,1 +1,2 @@
-Welcome to the Awesomepandaxxa site 
+AwesomePandaxxa.com 
+
